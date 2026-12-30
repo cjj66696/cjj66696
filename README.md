@@ -7,6 +7,7 @@ I build tools that help research teams plan agent work, check results, and turn 
 | Project | What you can try |
 | --- | --- |
 | [**Agent Orchestrator**](https://github.com/cjj66696/agent-orchestrator) | Compare two work queues under a token budget. 在双机看板里分别估算缓存输入、未缓存输入和输出。 |
+| [**OrganoidQuant**](https://github.com/cjj66696/organoidquant) | Measure 3D cell geometry and tissue profiles in Python. 用合成显微图像试算单细胞体积、三轴与血管骨架长度。 [Notebook](https://github.com/cjj66696/organoidquant/blob/main/examples/quickstart.ipynb) |
 | [**Scientific Figure Skills**](https://github.com/cjj66696/scientific-figure-skills) | Rebuild 32 plot types from synthetic examples. 五个技能覆盖绘图、偏好检查、分层复现与证据评阅。 |
 | [**Agent Watchdog**](https://github.com/cjj66696/agent-watchdog) | Track file changes, job snapshots and deadlines locally. 用 Python 对变化去重，待处理事件进入本地队列。 |
 | [**Forma Naturae**](https://github.com/cjj66696/forma-naturae) | Explore eight scientific cover studies. 从八叉树到引力波，逐幅查看数据来源和创作方法。 |
