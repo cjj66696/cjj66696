@@ -2,8 +2,6 @@
 
 I build tools that help research teams plan agent work, check results, and turn data into figures.
 
-我关心两个问题。一次任务需要多少资源？一幅图里的每条线，能否追溯到它的数据？
-
 ### Selected projects · 工具与作品
 
 | Project | What you can try |
